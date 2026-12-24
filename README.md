@@ -35,6 +35,7 @@ Polymarket is a decentralized information markets platform where users can trade
 - [Polyteller](https://chromewebstore.google.com/detail/polyteller) - Essential trading tools including real-time countdowns, smart notifications, and privacy mode
 - [Polyhelper](https://chromewebstore.google.com/detail/polyhelper) - Enhanced Polymarket experience with countdowns, notifications, and privacy features
 - [Nevua Markets Plugin](https://chromewebstore.google.com/detail/nevua-markets-plugin) - Price alerts with over/under thresholds and real-time monitoring
+- [PolyEdge Lite](https://github.com/kentsmallt/polyedge-lite) - Open-source MIT Manifest V3 extension that overlays live implied probability sum, vig/overround, bid-ask spread, and Kelly break-even on Polymarket pages (read-only, zero dependencies)
 
 ### Firefox Extensions
 
